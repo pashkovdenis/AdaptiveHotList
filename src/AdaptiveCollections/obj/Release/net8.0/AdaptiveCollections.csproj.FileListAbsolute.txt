@@ -1,0 +1,11 @@
+C:\Users\admin\Downloads\AdaptiveHotListProject\AdaptiveHotListProject\src\AdaptiveCollections\bin\Release\net8.0\AdaptiveCollections.deps.json
+C:\Users\admin\Downloads\AdaptiveHotListProject\AdaptiveHotListProject\src\AdaptiveCollections\bin\Release\net8.0\AdaptiveCollections.dll
+C:\Users\admin\Downloads\AdaptiveHotListProject\AdaptiveHotListProject\src\AdaptiveCollections\bin\Release\net8.0\AdaptiveCollections.pdb
+C:\Users\admin\Downloads\AdaptiveHotListProject\AdaptiveHotListProject\src\AdaptiveCollections\obj\Release\net8.0\AdaptiveCollections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Downloads\AdaptiveHotListProject\AdaptiveHotListProject\src\AdaptiveCollections\obj\Release\net8.0\AdaptiveCollections.AssemblyInfoInputs.cache
+C:\Users\admin\Downloads\AdaptiveHotListProject\AdaptiveHotListProject\src\AdaptiveCollections\obj\Release\net8.0\AdaptiveCollections.AssemblyInfo.cs
+C:\Users\admin\Downloads\AdaptiveHotListProject\AdaptiveHotListProject\src\AdaptiveCollections\obj\Release\net8.0\AdaptiveCollections.csproj.CoreCompileInputs.cache
+C:\Users\admin\Downloads\AdaptiveHotListProject\AdaptiveHotListProject\src\AdaptiveCollections\obj\Release\net8.0\AdaptiveCollections.dll
+C:\Users\admin\Downloads\AdaptiveHotListProject\AdaptiveHotListProject\src\AdaptiveCollections\obj\Release\net8.0\refint\AdaptiveCollections.dll
+C:\Users\admin\Downloads\AdaptiveHotListProject\AdaptiveHotListProject\src\AdaptiveCollections\obj\Release\net8.0\AdaptiveCollections.pdb
+C:\Users\admin\Downloads\AdaptiveHotListProject\AdaptiveHotListProject\src\AdaptiveCollections\obj\Release\net8.0\ref\AdaptiveCollections.dll

@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Downloads\\AdaptiveHotListProject\\AdaptiveHotListProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A40E0A-66A8-4631-B350-7D2864D2B31E}|benchmarks\\AdaptiveCollections.Benchmarks\\AdaptiveCollections.Benchmarks.csproj|c:\\users\\admin\\downloads\\adaptivehotlistproject\\adaptivehotlistproject\\benchmarks\\adaptivecollections.benchmarks\\hotlistbenchmarks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7A40E0A-66A8-4631-B350-7D2864D2B31E}|benchmarks\\AdaptiveCollections.Benchmarks\\AdaptiveCollections.Benchmarks.csproj|solutionrelative:benchmarks\\adaptivecollections.benchmarks\\hotlistbenchmarks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7A40E0A-66A8-4631-B350-7D2864D2B31E}|benchmarks\\AdaptiveCollections.Benchmarks\\AdaptiveCollections.Benchmarks.csproj|c:\\users\\admin\\downloads\\adaptivehotlistproject\\adaptivehotlistproject\\benchmarks\\adaptivecollections.benchmarks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7A40E0A-66A8-4631-B350-7D2864D2B31E}|benchmarks\\AdaptiveCollections.Benchmarks\\AdaptiveCollections.Benchmarks.csproj|solutionrelative:benchmarks\\adaptivecollections.benchmarks\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1E760C5-AD32-4E8A-9D93-2BBEEDC8A101}|src\\AdaptiveCollections\\AdaptiveCollections.csproj|c:\\users\\admin\\downloads\\adaptivehotlistproject\\adaptivehotlistproject\\src\\adaptivecollections\\adaptivehotlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1E760C5-AD32-4E8A-9D93-2BBEEDC8A101}|src\\AdaptiveCollections\\AdaptiveCollections.csproj|solutionrelative:src\\adaptivecollections\\adaptivehotlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5C85B48-077C-49A4-B6C7-8F00B86A4F22}|tests\\AdaptiveCollections.Tests\\AdaptiveCollections.Tests.csproj|c:\\users\\admin\\downloads\\adaptivehotlistproject\\adaptivehotlistproject\\tests\\adaptivecollections.tests\\adaptivehotlisttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5C85B48-077C-49A4-B6C7-8F00B86A4F22}|tests\\AdaptiveCollections.Tests\\AdaptiveCollections.Tests.csproj|solutionrelative:tests\\adaptivecollections.tests\\adaptivehotlisttests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1E760C5-AD32-4E8A-9D93-2BBEEDC8A101}|src\\AdaptiveCollections\\AdaptiveCollections.csproj|c:\\users\\admin\\downloads\\adaptivehotlistproject\\adaptivehotlistproject\\src\\adaptivecollections\\sortedbaselinehotlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1E760C5-AD32-4E8A-9D93-2BBEEDC8A101}|src\\AdaptiveCollections\\AdaptiveCollections.csproj|solutionrelative:src\\adaptivecollections\\sortedbaselinehotlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HotListBenchmarks.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\AdaptiveHotListProject\\AdaptiveHotListProject\\benchmarks\\AdaptiveCollections.Benchmarks\\HotListBenchmarks.cs",
+              "RelativeDocumentMoniker": "benchmarks\\AdaptiveCollections.Benchmarks\\HotListBenchmarks.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\AdaptiveHotListProject\\AdaptiveHotListProject\\benchmarks\\AdaptiveCollections.Benchmarks\\HotListBenchmarks.cs",
+              "RelativeToolTip": "benchmarks\\AdaptiveCollections.Benchmarks\\HotListBenchmarks.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAqwGYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:12:28.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\AdaptiveHotListProject\\AdaptiveHotListProject\\benchmarks\\AdaptiveCollections.Benchmarks\\Program.cs",
+              "RelativeDocumentMoniker": "benchmarks\\AdaptiveCollections.Benchmarks\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\AdaptiveHotListProject\\AdaptiveHotListProject\\benchmarks\\AdaptiveCollections.Benchmarks\\Program.cs",
+              "RelativeToolTip": "benchmarks\\AdaptiveCollections.Benchmarks\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:09:37.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdaptiveHotListTests.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\AdaptiveHotListProject\\AdaptiveHotListProject\\tests\\AdaptiveCollections.Tests\\AdaptiveHotListTests.cs",
+              "RelativeDocumentMoniker": "tests\\AdaptiveCollections.Tests\\AdaptiveHotListTests.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\AdaptiveHotListProject\\AdaptiveHotListProject\\tests\\AdaptiveCollections.Tests\\AdaptiveHotListTests.cs",
+              "RelativeToolTip": "tests\\AdaptiveCollections.Tests\\AdaptiveHotListTests.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAcwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:08:53.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdaptiveHotList.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\AdaptiveHotListProject\\AdaptiveHotListProject\\src\\AdaptiveCollections\\AdaptiveHotList.cs",
+              "RelativeDocumentMoniker": "src\\AdaptiveCollections\\AdaptiveHotList.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\AdaptiveHotListProject\\AdaptiveHotListProject\\src\\AdaptiveCollections\\AdaptiveHotList.cs",
+              "RelativeToolTip": "src\\AdaptiveCollections\\AdaptiveHotList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:03:27.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SortedBaselineHotList.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Downloads\\AdaptiveHotListProject\\AdaptiveHotListProject\\src\\AdaptiveCollections\\SortedBaselineHotList.cs",
+              "RelativeDocumentMoniker": "src\\AdaptiveCollections\\SortedBaselineHotList.cs",
+              "ToolTip": "C:\\Users\\admin\\Downloads\\AdaptiveHotListProject\\AdaptiveHotListProject\\src\\AdaptiveCollections\\SortedBaselineHotList.cs",
+              "RelativeToolTip": "src\\AdaptiveCollections\\SortedBaselineHotList.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAmwAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T10:03:21.205Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

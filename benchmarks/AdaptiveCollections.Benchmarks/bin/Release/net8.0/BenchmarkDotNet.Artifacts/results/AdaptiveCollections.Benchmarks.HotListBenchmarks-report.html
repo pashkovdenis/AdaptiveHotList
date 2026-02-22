@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8' />
+<title>AdaptiveCollections.Benchmarks.HotListBenchmarks-20260222-121058</title>
+
+<style type="text/css">
+	table { border-collapse: collapse; display: block; width: 100%; overflow: auto; }
+	td, th { padding: 6px 13px; border: 1px solid #ddd; text-align: right; }
+	tr { background-color: #fff; border-top: 1px solid #ccc; }
+	tr:nth-child(even) { background: #f8f8f8; }
+</style>
+</head>
+<body>
+<pre><code>
+BenchmarkDotNet v0.13.12, Windows 11 (10.0.26200.7840)
+Unknown processor
+.NET SDK 10.0.101
+  [Host]     : .NET 8.0.22 (8.0.2225.52707), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI [AttachedDebugger]
+  DefaultJob : .NET 8.0.22 (8.0.2225.52707), X64 RyuJIT AVX-512F+CD+BW+DQ+VL+VBMI
+</code></pre>
+<pre><code></code></pre>
+
+<table>
+<thead><tr><th>Method                      </th><th>N</th><th>Operations</th><th>HotSet</th><th>Mean  </th><th>Error</th><th>StdDev</th><th>Median</th><th>Ratio</th><th>RatioSD</th><th>Gen0</th><th>Gen1</th><th>Gen2</th><th>Allocated</th><th>Alloc Ratio</th>
+</tr>
+</thead><tbody><tr><td>Adaptive_StructArray_TouchSkewed</td><td>1000</td><td>20000</td><td>64</td><td>3.048 ms</td><td>0.1360 ms</td><td>0.4011 ms</td><td>2.937 ms</td><td>1.00</td><td>0.00</td><td>15.6250</td><td>-</td><td>-</td><td>68.74 KB</td><td>1.00</td>
+</tr><tr><td>Baseline_LinkedList_TouchSkewed</td><td>1000</td><td>20000</td><td>64</td><td>5.165 ms</td><td>0.1144 ms</td><td>0.3189 ms</td><td>5.152 ms</td><td>1.71</td><td>0.26</td><td>23.4375</td><td>-</td><td>-</td><td>116.42 KB</td><td>1.69</td>
+</tr><tr><td>Baseline_SortEachTouch_TouchSkewed</td><td>1000</td><td>20000</td><td>64</td><td>473.185 ms</td><td>9.0012 ms</td><td>8.8404 ms</td><td>470.435 ms</td><td>145.08</td><td>10.18</td><td>-</td><td>-</td><td>-</td><td>1327.82 KB</td><td>19.32</td>
+</tr><tr><td>Adaptive_StructArray_MixedChurn</td><td>1000</td><td>20000</td><td>64</td><td>2.750 ms</td><td>0.0528 ms</td><td>0.0965 ms</td><td>2.726 ms</td><td>0.92</td><td>0.10</td><td>15.6250</td><td>-</td><td>-</td><td>68.66 KB</td><td>1.00</td>
+</tr><tr><td>Baseline_LinkedList_MixedChurn</td><td>1000</td><td>20000</td><td>64</td><td>5.761 ms</td><td>0.1896 ms</td><td>0.5316 ms</td><td>5.723 ms</td><td>1.91</td><td>0.32</td><td>39.0625</td><td>7.8125</td><td>-</td><td>191.27 KB</td><td>2.78</td>
+</tr><tr><td>Baseline_SortEachTouch_MixedChurn</td><td>1000</td><td>20000</td><td>64</td><td>177.329 ms</td><td>3.5451 ms</td><td>9.0235 ms</td><td>175.790 ms</td><td>59.35</td><td>7.59</td><td>-</td><td>-</td><td>-</td><td>583.41 KB</td><td>8.49</td>
+</tr><tr><td>Adaptive_StructArray_TouchSkewed</td><td>10000</td><td>20000</td><td>64</td><td>41.248 ms</td><td>0.8234 ms</td><td>2.0958 ms</td><td>40.960 ms</td><td>1.00</td><td>0.00</td><td>153.8462</td><td>153.8462</td><td>153.8462</td><td>666.48 KB</td><td>1.00</td>
+</tr><tr><td>Baseline_LinkedList_TouchSkewed</td><td>10000</td><td>20000</td><td>64</td><td>94.365 ms</td><td>2.8809 ms</td><td>8.4945 ms</td><td>91.393 ms</td><td>2.29</td><td>0.24</td><td>200.0000</td><td>-</td><td>-</td><td>1136.02 KB</td><td>1.70</td>
+</tr><tr><td>Baseline_SortEachTouch_TouchSkewed</td><td>10000</td><td>20000</td><td>64</td><td>6,055.300 ms</td><td>131.3551 ms</td><td>368.3339 ms</td><td>5,996.462 ms</td><td>147.28</td><td>11.12</td><td>-</td><td>-</td><td>-</td><td>1995.79 KB</td><td>2.99</td>
+</tr><tr><td>Adaptive_StructArray_MixedChurn</td><td>10000</td><td>20000</td><td>64</td><td>209.494 ms</td><td>5.6292 ms</td><td>16.4207 ms</td><td>207.566 ms</td><td>5.09</td><td>0.43</td><td>-</td><td>-</td><td>-</td><td>666.44 KB</td><td>1.00</td>
+</tr><tr><td>Baseline_LinkedList_MixedChurn</td><td>10000</td><td>20000</td><td>64</td><td>396.904 ms</td><td>9.2494 ms</td><td>27.1268 ms</td><td>393.493 ms</td><td>9.53</td><td>0.85</td><td>-</td><td>-</td><td>-</td><td>1293.6 KB</td><td>1.94</td>
+</tr><tr><td>Baseline_SortEachTouch_MixedChurn</td><td>10000</td><td>20000</td><td>64</td><td>4,929.176 ms</td><td>98.1238 ms</td><td>255.0368 ms</td><td>4,919.791 ms</td><td>119.56</td><td>8.03</td><td>-</td><td>-</td><td>-</td><td>1834.16 KB</td><td>2.75</td>
+</tr></tbody></table>
+</body>
+</html>
